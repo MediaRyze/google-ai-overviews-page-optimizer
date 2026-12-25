@@ -1,0 +1,27 @@
+{
+  "name": "google-ai-overviews-page-optimizer",
+  "displayName": "Google AI Overviews Optimizer - Ryze",
+  "version": "1.0.0",
+  "description": "Google AI Overviews analysis for your own searches and pages. Suggests searches to look up, logs where you saw AI Overviews and which pages they linked to, checks if a page answers a question, and compares it with the linked pages. Reads Search Console for searches with steady impressions and fewer clicks. Drafts answers from facts you confirm and saves a text only with your approval. Uses an MCP connector that you choose, or files. Google decides when AI Overviews appear.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/google-ai-overviews-page-optimizer",
+  "repository": "https://github.com/MediaRyze/google-ai-overviews-page-optimizer",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/google-ai-overviews-page-optimizer/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/google-ai-overviews-page-optimizer/issues",
+  "documentationUrl": "https://github.com/MediaRyze/google-ai-overviews-page-optimizer#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "google-ai-overviews",
+    "ai-overviews",
+    "seo",
+    "search-console",
+    "page-analysis",
+    "source-comparison",
+    "answer-writing"
+  ],
+  "skills": "./skills"
+}
